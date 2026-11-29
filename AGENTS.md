@@ -27,7 +27,7 @@ Avengers are subagents used for concrete, bounded work.
 
 When Codex supports model selection for subagents, prefer:
 
-- Model: `gpt-5.6-luna`
+- Model: `gpt-6.1-terra`
 - Reasoning effort: `medium`
 
 If that model or reasoning configuration is unavailable, explicitly state that limitation rather than silently substituting another model.
